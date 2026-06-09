@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cookie Quest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel hero-panel">
+        <p class="eyebrow">Demonstração de cookies em ação</p>
+        <h1>Cookie Quest</h1>
+        <p class="lead">
+          Clique nos cookies, guarde seu nome e veja como o navegador lembra seus dados
+          mesmo depois de recarregar a página.
+        </p>
+
+        <div class="chip-row">
+          <span class="chip">🍪 Cookies de sessão</span>
+        </div>
+      </section>
+
+      <section class="panel game-panel">
+        <div class="score-card">
+          <p>Cookies coletados</p>
+          <strong id="score">0</strong>
+          <span id="levelLabel">Nível inicial</span>
+        </div>
+
+        <div class="mission-board" aria-label="Missões do jogo">
+          <article class="mission-card active" id="mission1">
+            <span class="badge">Missão 1</span>
+            <h3>Coletar cookies</h3>
+            <p>Clique no cookie para ganhar pontos e ativar o jogo.</p>
+          </article>
+          <article class="mission-card" id="mission2">
+            <span class="badge">Missão 2</span>
+            <h3>Salvar seu perfil</h3>
+            <p>Digite seu nome e use um cookie para lembrar quem você é.</p>
+          </article>
+          <article class="mission-card" id="mission3">
+            <span class="badge">Missão 3</span>
+            <h3>Persistir o tema</h3>
+            <p>Troque o tema e veja o cookie manter a preferência.</p>
+          </article>
+        </div>
+
+        <button id="cookieBtn" class="cookie-btn" aria-label="Coletar cookie">🍪</button>
+
+        <div class="controls-grid">
+          <label class="field">
+            <span>Seu nome</span>
+            <input id="playerName" type="text" maxlength="18" placeholder="Digite seu nome" />
+          </label>
+          <button id="saveNameBtn" class="ghost-btn">Salvar nome</button>
+          <button id="themeBtn" class="ghost-btn">Alternar tema</button>
+          <button id="clearBtn" class="danger-btn">Limpar cookies</button>
+        </div>
+
+        <p id="statusMessage" class="status-message">A cada clique, um cookie é somado e registrado no navegador.</p>
+      </section>
+
+      <section class="panel info-panel">
+        <h2>Como isso funciona?</h2>
+        <ul>
+          <li>O botão <strong>🍪</strong> aumenta sua pontuação.</li>
+          <li>O nome e a pontuação são salvos em cookies do navegador.</li>
+          <li>Ao recarregar, a página lê esses cookies e continua o jogo.</li>
+          <li>O botão <strong>Limpar cookies</strong> remove os dados salvos.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
