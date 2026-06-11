@@ -1,218 +1,218 @@
-:root {
-  color-scheme: dark;
-  --bg: linear-gradient(135deg, #111827, #1f2937 40%, #111827);
-  --panel: rgba(17, 24, 39, 0.88);
-  --panel-border: rgba(255, 255, 255, 0.08);
-  --text: #eff6ff;
-  --muted: #dbe4f0;
-  --accent: #f59e0b;
-  --accent-2: #fb7185;
-  --success: #4ade80;
+:root { /* Define as variáveis principais do tema escuro. */
+  color-scheme: dark; /* Diz ao navegador para usar esquema escuro. */
+  --bg: linear-gradient(135deg, #111827, #1f2937 40%, #111827); /* Define o fundo degradê escuro. */
+  --panel: rgba(17, 24, 39, 0.88); /* Define a cor dos painéis. */
+  --panel-border: rgba(255, 255, 255, 0.08); /* Define a borda translúcida dos painéis. */
+  --text: #eff6ff; /* Define a cor do texto principal. */
+  --muted: #dbe4f0; /* Define a cor do texto secundário. */
+  --accent: #f59e0b; /* Define a cor de destaque principal. */
+  --accent-2: #fb7185; /* Define a cor secundária de destaque. */
+  --success: #4ade80; /* Define a cor de sucesso. */
 }
 
-:root[data-theme='light'] {
-  color-scheme: light;
-  --bg: linear-gradient(135deg, #fff7ed, #fff1f2 45%, #f8fafc);
-  --panel: rgba(255, 255, 255, 0.92);
-  --panel-border: rgba(15, 23, 42, 0.12);
-  --text: #111827;
-  --muted: #334155;
-  --accent: #f59e0b;
-  --accent-2: #ec4899;
-  --success: #15803d;
+:root[data-theme='light'] { /* Aplica um tema claro quando o atributo existir. */
+  color-scheme: light; /* Define o esquema visual claro. */
+  --bg: linear-gradient(135deg, #fff7ed, #fff1f2 45%, #f8fafc); /* Define o fundo degradê claro. */
+  --panel: rgba(255, 255, 255, 0.92); /* Define a cor clara dos painéis. */
+  --panel-border: rgba(15, 23, 42, 0.12); /* Define a borda suave do tema claro. */
+  --text: #111827; /* Define o texto escuro do tema claro. */
+  --muted: #334155; /* Define o texto secundário claro. */
+  --accent: #f59e0b; /* Mantém o destaque dourado. */
+  --accent-2: #ec4899; /* Define a cor rosa do tema claro. */
+  --success: #15803d; /* Define a cor verde de sucesso clara. */
 }
 
-* { box-sizing: border-box; }
+* { box-sizing: border-box; } /* Faz todos os elementos respeitarem padding e borda. */
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  font-family: 'Inter', sans-serif;
-  color: var(--text);
-  background: var(--bg);
+body { /* Define o estilo base da página. */
+  margin: 0; /* Remove a margem padrão do navegador. */
+  min-height: 100vh; /* Garante altura mínima da tela inteira. */
+  font-family: 'Inter', sans-serif; /* Usa a fonte Inter com fallback sans-serif. */
+  color: var(--text); /* Aplica a cor principal do tema. */
+  background: var(--bg); /* Aplica o fundo com gradiente. */
 }
 
-.app-shell {
-  width: min(1200px, calc(100vw - 2rem));
-  margin: 0 auto;
-  padding: 24px 0 48px;
-  display: grid;
-  gap: 18px;
+.app-shell { /* Define o contêiner principal da interface. */
+  width: min(1200px, calc(100vw - 2rem)); /* Ajusta a largura máxima da tela. */
+  margin: 0 auto; /* Centraliza o conteúdo horizontalmente. */
+  padding: 24px 0 48px; /* Dá espaçamento interno da interface. */
+  display: grid; /* Organiza os painéis em grade. */
+  gap: 18px; /* Define o espaço entre os painéis. */
 }
 
-.panel {
-  background: var(--panel);
-  border: 1px solid var(--panel-border);
-  border-radius: 24px;
-  padding: 22px;
-  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+.panel { /* Define o visual padrão dos cartões. */
+  background: var(--panel); /* Usa a cor de fundo do painel. */
+  border: 1px solid var(--panel-border); /* Aplica a borda translúcida. */
+  border-radius: 24px; /* Arredonda os cantos dos painéis. */
+  padding: 22px; /* Define o preenchimento interno. */
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25); /* Adiciona sombra para profundidade. */
 }
 
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 0.35em;
-  font-size: 0.75rem;
-  color: var(--accent);
+.eyebrow { /* Estiliza o texto pequeno de destaque. */
+  text-transform: uppercase; /* Deixa o texto em maiúsculas. */
+  letter-spacing: 0.35em; /* Aumenta o espaçamento entre letras. */
+  font-size: 0.75rem; /* Define o tamanho pequeno da legenda. */
+  color: var(--accent); /* Usa a cor de destaque. */
 }
 
-h1 {
-  font-size: clamp(2.4rem, 6vw, 4rem);
-  margin: 8px 0 6px;
+h1 { /* Estiliza o título principal. */
+  font-size: clamp(2.4rem, 6vw, 4rem); /* Ajusta o tamanho do título responsivamente. */
+  margin: 8px 0 6px; /* Define margem superior e inferior. */
 }
 
-.lead, .status-message, li {
-  color: var(--muted);
-  line-height: 1.55;
+.lead, .status-message, li { /* Define o estilo do texto auxiliar e listas. */
+  color: var(--muted); /* Usa a cor secundária do texto. */
+  line-height: 1.55; /* Ajusta a altura da linha para leitura. */
 }
 
-.chip-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 14px;
+.chip-row { /* Organiza as badges de informação. */
+  display: flex; /* Usa layout flexível. */
+  flex-wrap: wrap; /* Permite quebrar linhas quando necessário. */
+  gap: 10px; /* Define o espaço entre os chips. */
+  margin-top: 14px; /* Afasta o bloco do texto anterior. */
 }
 
-.chip {
-  border: 1px solid var(--panel-border);
-  border-radius: 999px;
-  padding: 8px 10px;
-  background: rgba(255, 255, 255, 0.04);
-  font-size: 0.95rem;
+.chip { /* Estiliza os chips de categoria. */
+  border: 1px solid var(--panel-border); /* Define a borda translúcida. */
+  border-radius: 999px; /* Deixa os chips totalmente arredondados. */
+  padding: 8px 10px; /* Define o espaçamento interno. */
+  background: rgba(255, 255, 255, 0.04); /* Dá leve fundo translúcido. */
+  font-size: 0.95rem; /* Ajusta o tamanho da fonte. */
 }
 
-.game-panel {
-  display: grid;
-  gap: 18px;
-  justify-items: center;
+.game-panel { /* Define o painel principal do jogo. */
+  display: grid; /* Organiza o conteúdo em grade. */
+  gap: 18px; /* Espaço entre os blocos internos. */
+  justify-items: center; /* Centraliza os itens da grade. */
 }
 
-.score-card {
-  text-align: center;
-  background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(244, 63, 94, 0.08));
-  border: 1px solid rgba(245, 158, 11, 0.28);
-  border-radius: 18px;
-  padding: 14px 18px;
-  width: 100%;
-  max-width: 340px;
+.score-card { /* Estiliza o card de pontuação. */
+  text-align: center; /* Centraliza o texto do card. */
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(244, 63, 94, 0.08)); /* Cria fundo dourado-rosa. */
+  border: 1px solid rgba(245, 158, 11, 0.28); /* Define borda dourada translúcida. */
+  border-radius: 18px; /* Arredonda o card. */
+  padding: 14px 18px; /* Define o preenchimento interno. */
+  width: 100%; /* Ocupa toda a largura disponível. */
+  max-width: 340px; /* Limita a largura máxima. */
 }
 
-.score-card p { margin: 0 0 4px; color: var(--muted); }
-.score-card strong { font-size: 2.2rem; display: block; }
-.score-card span { color: var(--accent); font-weight: 700; }
+.score-card p { margin: 0 0 4px; color: var(--muted); } /* Estiliza a legenda do card. */
+.score-card strong { font-size: 2.2rem; display: block; } /* Estiliza o número da pontuação. */
+.score-card span { color: var(--accent); font-weight: 700; } /* Estiliza o rótulo do nível. */
 
-.mission-board {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  width: 100%;
+.mission-board { /* Organiza o quadro de missões em colunas. */
+  display: grid; /* Usa layout de grade. */
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* Cria três colunas iguais. */
+  gap: 12px; /* Define espaço entre as missões. */
+  width: 100%; /* Ocupa a largura total do painel. */
 }
 
-.mission-card {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--panel-border);
-  border-radius: 18px;
-  padding: 12px;
+.mission-card { /* Estiliza cada cartão de missão. */
+  background: rgba(255, 255, 255, 0.05); /* Define fundo leve. */
+  border: 1px solid var(--panel-border); /* Aplica borda translúcida. */
+  border-radius: 18px; /* Arredonda as pontas. */
+  padding: 12px; /* Define espaço interno. */
 }
 
-.mission-card.active {
-  border-color: rgba(251, 191, 36, 0.55);
-  background: rgba(251, 191, 36, 0.08);
+.mission-card.active { /* Destaca a missão atualmente ativa. */
+  border-color: rgba(251, 191, 36, 0.55); /* Define borda dourada. */
+  background: rgba(251, 191, 36, 0.08); /* Define fundo amarelo suave. */
 }
 
-.mission-card.complete {
-  border-color: rgba(74, 222, 128, 0.6);
-  background: rgba(74, 222, 128, 0.08);
+.mission-card.complete { /* Marca a missão como concluída. */
+  border-color: rgba(74, 222, 128, 0.6); /* Define borda verde. */
+  background: rgba(74, 222, 128, 0.08); /* Define fundo verde suave. */
 }
 
-.badge {
-  display: inline-block;
-  margin-bottom: 6px;
-  padding: 4px 8px;
-  border-radius: 999px;
-  background: rgba(56, 189, 248, 0.12);
-  color: #bae6fd;
-  font-size: 0.82rem;
-  font-weight: 700;
+.badge { /* Estiliza a etiqueta da missão. */
+  display: inline-block; /* Mantém a badge em linha. */
+  margin-bottom: 6px; /* Espaço abaixo da badge. */
+  padding: 4px 8px; /* Define espaço interno. */
+  border-radius: 999px; /* Deixa a badge arredondada. */
+  background: rgba(56, 189, 248, 0.12); /* Define fundo azul suave. */
+  color: #bae6fd; /* Define a cor do texto da badge. */
+  font-size: 0.82rem; /* Ajusta o tamanho da fonte. */
+  font-weight: 700; /* Deixa o texto em negrito. */
 }
 
-.mission-card h3 { margin: 0 0 6px; font-size: 1rem; }
-.mission-card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.mission-card h3 { margin: 0 0 6px; font-size: 1rem; } /* Estiliza o título da missão. */
+.mission-card p { margin: 0; color: var(--muted); font-size: 0.95rem; } /* Estiliza o texto da missão. */
 
-.cookie-btn {
-  width: 132px;
-  height: 132px;
-  border-radius: 50%;
-  border: none;
-  font-size: 3rem;
-  background: radial-gradient(circle at 30% 30%, #fef08a 0, #f59e0b 55%, #b45309 100%);
-  color: #fff;
-  cursor: pointer;
-  box-shadow: 0 14px 30px rgba(249, 115, 22, 0.35);
-  transition: transform 120ms ease, box-shadow 120ms ease;
+.cookie-btn { /* Define o botão de cookie principal. */
+  width: 132px; /* Define largura do botão. */
+  height: 132px; /* Define altura do botão. */
+  border-radius: 50%; /* Torna o botão circular. */
+  border: none; /* Remove a borda padrão. */
+  font-size: 3rem; /* Aumenta o tamanho do emoji. */
+  background: radial-gradient(circle at 30% 30%, #fef08a 0, #f59e0b 55%, #b45309 100%); /* Cria um efeito de cookie dourado. */
+  color: #fff; /* Define a cor do emoji. */
+  cursor: pointer; /* Mostra cursor clicável. */
+  box-shadow: 0 14px 30px rgba(249, 115, 22, 0.35); /* Dá sombra ao botão. */
+  transition: transform 120ms ease, box-shadow 120ms ease; /* Suaviza a animação visual. */
 }
 
-.cookie-btn:hover { transform: scale(1.03); }
-.cookie-btn:active { transform: scale(0.96); }
+.cookie-btn:hover { transform: scale(1.03); } /* Leve aumento ao passar o mouse. */
+.cookie-btn:active { transform: scale(0.96); } /* Recuo ao clicar. */
 
-.controls-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  width: 100%;
-  max-width: 520px;
+.controls-grid { /* Organiza a grade dos controles. */
+  display: grid; /* Usa layout de grade. */
+  grid-template-columns: repeat(2, minmax(0, 1fr)); /* Cria duas colunas. */
+  gap: 10px; /* Espaço entre os botões. */
+  width: 100%; /* Ocupa toda a largura. */
+  max-width: 520px; /* Limita a largura máxima. */
 }
 
-.field {
-  display: grid;
-  gap: 6px;
-  grid-column: 1 / -1;
+.field { /* Define o bloco do campo de nome. */
+  display: grid; /* Usa layout em grade. */
+  gap: 6px; /* Espaço interno entre rótulo e input. */
+  grid-column: 1 / -1; /* Faz o campo ocupar as duas colunas. */
 }
 
-.field span { color: var(--muted); font-weight: 600; }
+.field span { color: var(--muted); font-weight: 600; } /* Estiliza o texto do rótulo. */
 
-input {
-  border-radius: 12px;
-  border: 1px solid var(--panel-border);
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--text);
-  padding: 12px 14px;
-  font: inherit;
+input { /* Define o estilo dos campos de entrada. */
+  border-radius: 12px; /* Arredonda o input. */
+  border: 1px solid var(--panel-border); /* Aplica a borda translúcida. */
+  background: rgba(255, 255, 255, 0.08); /* Define fundo translúcido. */
+  color: var(--text); /* Usa a cor do texto principal. */
+  padding: 12px 14px; /* Define espaço interno. */
+  font: inherit; /* Herdar a fonte do sistema. */
 }
 
-button {
-  border-radius: 12px;
-  border: 1px solid transparent;
-  padding: 12px 14px;
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
+button { /* Define o estilo dos botões. */
+  border-radius: 12px; /* Arredonda os botões. */
+  border: 1px solid transparent; /* Define borda invisível padrão. */
+  padding: 12px 14px; /* Define espaço interno. */
+  font: inherit; /* Herdar a fonte do sistema. */
+  font-weight: 700; /* Deixa o texto em negrito. */
+  cursor: pointer; /* Mostra cursor clicável. */
 }
 
-.ghost-btn {
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--text);
-  border-color: var(--panel-border);
+.ghost-btn { /* Estiliza os botões secundários. */
+  background: rgba(255, 255, 255, 0.08); /* Fundo suave. */
+  color: var(--text); /* Cor do texto. */
+  border-color: var(--panel-border); /* Borda translúcida. */
 }
 
-.danger-btn {
-  background: rgba(244, 63, 94, 0.14);
-  color: #fecdd3;
-  border-color: rgba(244, 63, 94, 0.28);
+.danger-btn { /* Estiliza o botão de limpeza. */
+  background: rgba(244, 63, 94, 0.14); /* Fundo vermelho suave. */
+  color: #fecdd3; /* Cor do texto claro. */
+  border-color: rgba(244, 63, 94, 0.28); /* Borda vermelha translúcida. */
 }
 
-.status-message {
-  text-align: center;
-  margin-top: 4px;
-  min-height: 1.8em;
+.status-message { /* Estiliza a mensagem de status. */
+  text-align: center; /* Centraliza o texto. */
+  margin-top: 4px; /* Espaço acima da mensagem. */
+  min-height: 1.8em; /* Garante área mínima para o texto. */
 }
 
-.info-panel h2 { margin-top: 0; }
+.info-panel h2 { margin-top: 0; } /* Remove a margem superior do título da seção informativa. */
 
-@media (max-width: 900px) {
-  .mission-board { grid-template-columns: 1fr; }
+@media (max-width: 900px) { /* Ajusta layout em telas menores. */
+  .mission-board { grid-template-columns: 1fr; } /* Empilha as missões em uma coluna. */
 }
 
-@media (max-width: 760px) {
-  .controls-grid { grid-template-columns: 1fr; }
-  .cookie-btn { width: 112px; height: 112px; font-size: 2.5rem; }
+@media (max-width: 760px) { /* Ajusta layout em telas menores ainda. */
+  .controls-grid { grid-template-columns: 1fr; } /* Empilha os controles em uma coluna. */
+  .cookie-btn { width: 112px; height: 112px; font-size: 2.5rem; } /* Reduz o botão do cookie. */
 }

@@ -1,83 +1,83 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cookie Quest</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<!DOCTYPE html> <!-- Define o tipo de documento HTML. -->
+<html lang="pt-BR"> <!-- Inicia a página em português do Brasil. -->
+  <head> <!-- Abre a seção de metadados e links. -->
+    <meta charset="UTF-8" /> <!-- Define a codificação dos caracteres. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Ajusta a escala para telas móveis. -->
+    <title>Cookie Quest</title> <!-- Define o título exibido na aba. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" /> <!-- Prepara a conexão com a fonte externa. -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> <!-- Prepara o domínio de origem da fonte. -->
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
       rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <main class="app-shell">
-      <section class="panel hero-panel">
-        <p class="eyebrow">Demonstração de cookies em ação</p>
-        <h1>Cookie Quest</h1>
-        <p class="lead">
-          Clique nos cookies, guarde seu nome e veja como o navegador lembra seus dados
-          mesmo depois de recarregar a página.
-        </p>
+    /> <!-- Carrega a família de fonte Inter. -->
+    <link rel="stylesheet" href="style.css" /> <!-- Conecta o arquivo de estilos da página. -->
+  </head> <!-- Fecha a seção de cabeçalho. -->
+  <body> <!-- Abre o conteúdo principal visível. -->
+    <main class="app-shell"> <!-- Cria o contêiner principal da interface. -->
+      <section class="panel hero-panel"> <!-- Define o painel introdutório. -->
+        <p class="eyebrow">Demonstração de cookies em ação</p> <!-- Exibe o texto pequeno de destaque. -->
+        <h1>Cookie Quest</h1> <!-- Exibe o título principal. -->
+        <p class="lead"> <!-- Inicia o texto explicativo. -->
+          Clique nos cookies, guarde seu nome e veja como o navegador lembra seus dados <!-- Explica a proposta da demonstração. -->
+          mesmo depois de recarregar a página. <!-- Completa a descrição da experiência. -->
+        </p> <!-- Fecha o parágrafo principal. -->
 
-        <div class="chip-row">
-          <span class="chip">🍪 Cookies de sessão</span>
-        </div>
-      </section>
+        <div class="chip-row"> <!-- Cria a linha de etiquetas. -->
+          <span class="chip">🍪 Cookies de sessão</span> <!-- Mostra a badge de sessão. -->
+        </div> <!-- Fecha a linha de chips. -->
+      </section> <!-- Fecha o painel inicial. -->
 
-      <section class="panel game-panel">
-        <div class="score-card">
-          <p>Cookies coletados</p>
-          <strong id="score">0</strong>
-          <span id="levelLabel">Nível inicial</span>
-        </div>
+      <section class="panel game-panel"> <!-- Abre o painel do jogo. -->
+        <div class="score-card"> <!-- Cria o cartão de pontuação. -->
+          <p>Cookies coletados</p> <!-- Exibe a legenda da pontuação. -->
+          <strong id="score">0</strong> <!-- Mostra a contagem atual de cookies. -->
+          <span id="levelLabel">Nível inicial</span> <!-- Mostra o nível atual. -->
+        </div> <!-- Fecha o cartão de pontuação. -->
 
-        <div class="mission-board" aria-label="Missões do jogo">
-          <article class="mission-card active" id="mission1">
-            <span class="badge">Missão 1</span>
-            <h3>Coletar cookies</h3>
-            <p>Clique no cookie para ganhar pontos e ativar o jogo.</p>
-          </article>
-          <article class="mission-card" id="mission2">
-            <span class="badge">Missão 2</span>
-            <h3>Salvar seu perfil</h3>
-            <p>Digite seu nome e use um cookie para lembrar quem você é.</p>
-          </article>
-          <article class="mission-card" id="mission3">
-            <span class="badge">Missão 3</span>
-            <h3>Persistir o tema</h3>
-            <p>Troque o tema e veja o cookie manter a preferência.</p>
-          </article>
-        </div>
+        <div class="mission-board" aria-label="Missões do jogo"> <!-- Cria o quadro de missões. -->
+          <article class="mission-card active" id="mission1"> <!-- Define a missão 1 ativa. -->
+            <span class="badge">Missão 1</span> <!-- Exibe o rótulo da missão 1. -->
+            <h3>Coletar cookies</h3> <!-- Título da missão 1. -->
+            <p>Clique no cookie para ganhar pontos e ativar o jogo.</p> <!-- Descrição da missão 1. -->
+          </article> <!-- Fecha a missão 1. -->
+          <article class="mission-card" id="mission2"> <!-- Define a missão 2. -->
+            <span class="badge">Missão 2</span> <!-- Exibe o rótulo da missão 2. -->
+            <h3>Salvar seu perfil</h3> <!-- Título da missão 2. -->
+            <p>Digite seu nome e use um cookie para lembrar quem você é.</p> <!-- Descrição da missão 2. -->
+          </article> <!-- Fecha a missão 2. -->
+          <article class="mission-card" id="mission3"> <!-- Define a missão 3. -->
+            <span class="badge">Missão 3</span> <!-- Exibe o rótulo da missão 3. -->
+            <h3>Persistir o tema</h3> <!-- Título da missão 3. -->
+            <p>Troque o tema e veja o cookie manter a preferência.</p> <!-- Descrição da missão 3. -->
+          </article> <!-- Fecha a missão 3. -->
+        </div> <!-- Fecha o quadro de missões. -->
 
-        <button id="cookieBtn" class="cookie-btn" aria-label="Coletar cookie">🍪</button>
+        <button id="cookieBtn" class="cookie-btn" aria-label="Coletar cookie">🍪</button> <!-- Botão principal para coletar cookies. -->
 
-        <div class="controls-grid">
-          <label class="field">
-            <span>Seu nome</span>
-            <input id="playerName" type="text" maxlength="18" placeholder="Digite seu nome" />
-          </label>
-          <button id="saveNameBtn" class="ghost-btn">Salvar nome</button>
-          <button id="themeBtn" class="ghost-btn">Alternar tema</button>
-          <button id="clearBtn" class="danger-btn">Limpar cookies</button>
-        </div>
+        <div class="controls-grid"> <!-- Cria a grade de controles. -->
+          <label class="field"> <!-- Define o campo de nome. -->
+            <span>Seu nome</span> <!-- Texto do rótulo do campo. -->
+            <input id="playerName" type="text" maxlength="18" placeholder="Digite seu nome" /> <!-- Campo para o nome do jogador. -->
+          </label> <!-- Fecha o campo de nome. -->
+          <button id="saveNameBtn" class="ghost-btn">Salvar nome</button> <!-- Botão para salvar o nome. -->
+          <button id="themeBtn" class="ghost-btn">Alternar tema</button> <!-- Botão para trocar o tema. -->
+          <button id="clearBtn" class="danger-btn">Limpar cookies</button> <!-- Botão para apagar os cookies salvos. -->
+        </div> <!-- Fecha a grade de controles. -->
 
-        <p id="statusMessage" class="status-message">A cada clique, um cookie é somado e registrado no navegador.</p>
-      </section>
+        <p id="statusMessage" class="status-message">A cada clique, um cookie é somado e registrado no navegador.</p> <!-- Mostra o feedback da ação. -->
+      </section> <!-- Fecha o painel do jogo. -->
 
-      <section class="panel info-panel">
-        <h2>Como isso funciona?</h2>
-        <ul>
-          <li>O botão <strong>🍪</strong> aumenta sua pontuação.</li>
-          <li>O nome e a pontuação são salvos em cookies do navegador.</li>
-          <li>Ao recarregar, a página lê esses cookies e continua o jogo.</li>
-          <li>O botão <strong>Limpar cookies</strong> remove os dados salvos.</li>
-        </ul>
-      </section>
-    </main>
+      <section class="panel info-panel"> <!-- Abre o painel informativo. -->
+        <h2>Como isso funciona?</h2> <!-- Título da seção explicativa. -->
+        <ul> <!-- Inicia a lista de explicações. -->
+          <li>O botão <strong>🍪</strong> aumenta sua pontuação.</li> <!-- Explica a ação do botão. -->
+          <li>O nome e a pontuação são salvos em cookies do navegador.</li> <!-- Explica o armazenamento. -->
+          <li>Ao recarregar, a página lê esses cookies e continua o jogo.</li> <!-- Explica a persistência. -->
+          <li>O botão <strong>Limpar cookies</strong> remove os dados salvos.</li> <!-- Explica a limpeza dos dados. -->
+        </ul> <!-- Fecha a lista informativa. -->
+      </section> <!-- Fecha o painel informativo. -->
+    </main> <!-- Fecha o conteúdo principal. -->
 
-    <script src="script.js"></script>
-  </body>
-</html>
+    <script src="script.js"></script> <!-- Carrega o arquivo JavaScript do jogo. -->
+  </body> <!-- Fecha o corpo da página. -->
+</html> <!-- Fecha o documento HTML. -->
